@@ -54,7 +54,7 @@ GreenLight is not affiliated with or endorsed by the Driver and Vehicle Standard
 ---
 
 ## Support URL
-https://github.com/rishman-code/passmate/issues
+https://rishman-code.github.io/passmate/support.html
 
 ## Privacy Policy URL
 `docs/privacy-policy.html` in this repo is the actual policy text. Enable GitHub Pages

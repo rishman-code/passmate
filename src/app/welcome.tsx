@@ -23,7 +23,7 @@ interface WelcomeFeature {
 const WELCOME_FEATURES: WelcomeFeature[] = [
   { icon: 'checkmark-circle-outline', text: 'THE app you use to pass THIS time around' },
   { icon: 'locate-outline', text: 'Learns your weak spots and only drills those, nothing else' },
-  { icon: 'gift-outline', text: 'Free trial unlocks everything, no limited version' },
+  { icon: 'gift-outline', text: 'Every feature free, no limited version' },
 ];
 
 // A winding road behind the feature-card stack, drawn in a 0-100 percentage
